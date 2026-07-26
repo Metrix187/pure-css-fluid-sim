@@ -1,9 +1,17 @@
 # pure css fluid sim
 
-a real SPH fluid simulation — smoothed particle hydrodynamics, the weakly
-compressible Navier–Stokes discretization from [Müller et al., SCA 2003](https://matthias-research.github.io/pages/publications/sca03.pdf) —
-computed entirely by the CSS cascade. no javascript, no canvas, no webgl,
-no precomputed keyframes. open `index.html`, view source: it's divs.
+**the first real SPH fluid simulation ever implemented in pure css** — no
+javascript, no canvas, no webgl — just the browser's style engine
+integrating ~240 timesteps of weakly compressible navier–stokes down a
+chain of nested divs.
+
+*(first as far as anyone can tell. when i went looking for prior art, the
+search summary informed me this "is not feasible with css alone." anyway.)*
+
+specifically: smoothed particle hydrodynamics, the
+[Müller et al., SCA 2003](https://matthias-research.github.io/pages/publications/sca03.pdf)
+discretization, computed entirely by the css cascade with no precomputed
+keyframes. open `index.html`, view source: it's divs.
 
 **[live demo](https://metrix187.github.io/pure-css-fluid-sim/)** ·
 **[scrub mode](https://metrix187.github.io/pure-css-fluid-sim/scrub.html)** (scroll = time)
